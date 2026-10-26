@@ -165,3 +165,7 @@ patchbukkit/
 minecraft-sources*/
 gametestserver/
 report.xml
+
+# ARMv6 cross-build (see build/)
+/.armv6-toolchain/
+/dist/
